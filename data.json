@@ -1,0 +1,40 @@
+{
+  "participants": [
+    {
+      "id": "f4598cc4-9f77-44e0-ad6d-7148c855f516",
+      "code": "1837",
+      "name": "참가자 1",
+      "sensitivity": 80
+    },
+    {
+      "id": "09999a26-52b4-49d2-adc1-21a495ef7526",
+      "code": "2946",
+      "name": "참가자 2",
+      "sensitivity": 80
+    },
+    {
+      "id": "8d628b68-d53c-4cfa-afdd-9e17fb1520cc",
+      "code": "5172",
+      "name": "참가자 3",
+      "sensitivity": 80
+    },
+    {
+      "id": "6b0607bd-6d3a-4817-a1d5-9a76123a9fe3",
+      "code": "6381",
+      "name": "참가자 4",
+      "sensitivity": 80
+    },
+    {
+      "id": "b99026d6-1d17-4b4f-94ea-30e12d29dff3",
+      "code": "7405",
+      "name": "참가자 5",
+      "sensitivity": 80
+    },
+    {
+      "id": "373231fd-2544-4d9a-be81-09d4ca1064d2",
+      "code": "8629",
+      "name": "참가자 6",
+      "sensitivity": 80
+    }
+  ]
+}
